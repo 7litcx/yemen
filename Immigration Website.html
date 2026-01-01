@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بوابة الهجرة والجوازات اليمنية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- الرأس -->
+  <header class="main-header">
+    <div class="logo">YemPass</div>
+    <input type="search" placeholder="ابحث هنا..." class="search-box" />
+    <nav class="main-nav">
+      <div class="logo">
+      <a href="#services">الخدمات</a>
+      <a href="#appointments">المواعيد</a>
+      <a href="#inquiries">الاستفسارات</a>
+      <a href="#support">الدعم</a>
+      <!--<img src="yemen-emblem.png" alt="شعار الجمهورية اليمنية" />-->
+</div>
+    </nav>
+  </header>
+
+  <!-- الإعلانات -->
+  <section class="announcements">
+    <marquee>تحديث مهم: ساعات العمل الجديدة تبدأ من 8 صباحًا حتى 3 مساءً.</marquee>
+  </section>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="main-content">
+    <section id="home">
+      <h1>مرحبًا بكم في بوابة الهجرة والجوازات</h1>
+      <div class="service-links">
+        <a href="#passport">طلب جواز سفر</a>
+        <a href="#visa">معلومات التأشيرات</a>
+        <a href="#residency">خدمات الإقامة</a>
+      </div>
+    </section>
+
+    <!-- صفحة الخدمات -->
+    <section id="services">
+      <h2>الخدمات</h2>
+      <div class="service-category">
+        <div class="service">
+          <h3>جوازات السفر</h3>
+          <p>طلبات إصدار وتجديد الجوازات.</p>
+        </div>
+        <div class="service">
+          <h3>التأشيرات</h3>
+          <p>معلومات التأشيرات وإجراءات التقديم.</p>
+        </div>
+        <div class="service">
+          <h3>البطائق الشخصية</h3>
+          <p>خدمات الاصدار و الاجراءات</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- صفحة المواعيد -->
+    <section id="appointments">
+      <h2>حجز المواعيد</h2>
+      <form id="appointment-form">
+        <label>اختر الخدمة:</label>
+        <select>
+          <option>جواز سفر</option>
+          
+          <option>بطاقة شخصية</option>
+        </select>
+
+        <label>اختر التاريخ:</label>
+        <input type="date" required />
+
+        <label>اختر الوقت:</label>
+        <input type="time" required />
+
+        <label>الاسم الكامل:</label>
+        <input type="text" required />
+
+        <label>البريد الإلكتروني:</label>
+        <input type="email" required />
+
+        <button type="submit">تأكيد الموعد</button>
+      </form>
+    </section>
+
+    <!-- صفحة الاستفسارات -->
+    <section id="inquiries">
+      <h2>الاستفسارات</h2>
+      <form id="inquiry-form">
+        <label>رقم الطلب أو الهوية:</label>
+        <input type="text" required />
+        <button type="submit">تحقق من الحالة</button>
+      </form>
+      <div class="status-result">
+        <p>الحالة: قيد المعالجة</p>
+      </div>
+    </section>
+
+    <!-- صفحة الدعم -->
+    <section id="support">
+      <h2>الدعم والمساعدة</h2>
+      <div class="faq">
+        <h3>الأسئلة الشائعة</h3>
+        <ul>
+          <li>كيف يمكنني تجديد جوازي؟</li>
+          <li>ما هي متطلبات الحصول على تأشيرة؟</li>
+          <li>كيف أحجز موعد؟</li>
+        </ul>
+      </div>
+      <div class="contact">
+        <h3>اتصل بنا</h3>
+        <form id="contact-form">
+          <label>الاسم:</label>
+          <input type="text" required />
+          <label>البريد الإلكتروني:</label>
+          <input type="email" required />
+          <label>رسالتك:</label>
+          <textarea rows="4" required></textarea>
+          <button type="submit">إرسال</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="main-footer">
+    <p>معلومات الاتصال: 123456789 | contact@immigration.gov</p>
+    <p>مواقع المكاتب | روابط التواصل الاجتماعي: فيسبوك - تويتر - انستغرام</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
